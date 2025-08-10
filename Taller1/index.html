@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Type Battle</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Type Battle</h1>
+  <p id="instructions"></p>
+
+  <div id="player1"></div>
+  <div class="life-bar-container">
+    <div class="life-bar" id="lifeBar1"></div>
+  </div>
+  <div id="player2"></div>
+  <div class="life-bar-container">
+    <div class="life-bar" id="lifeBar2"></div>
+  </div>
+
+  <div id="countdown"></div>
+  <div id="message"></div>
+
+  <div class="track">
+    <div class="player p1" id="o_player1">A</div>
+  </div>
+
+  <div class="track">
+    <div class="player p2" id="o_player2">P</div>
+  </div>
+
+  <div id="finalScreen" style="display:none;">
+    <div id="winnerText"></div>
+    <button onclick="location.reload()">Jugar de nuevo</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
